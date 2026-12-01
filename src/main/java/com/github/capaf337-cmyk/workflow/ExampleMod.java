@@ -1,4 +1,4 @@
-package com.github.capaf337-cmyk.workflow;
+package com.github.capaf337cmyk.workflow;
 
 import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.init.Blocks;
